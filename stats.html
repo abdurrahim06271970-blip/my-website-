@@ -17,11 +17,8 @@
   --muted:#69738b;
   --border:#e8eaf2;
 }
-
 * {margin:0;padding:0;box-sizing:border-box;}
-
 html {scroll-behavior:smooth;}
-
 body {
   min-height:100vh;
   font-family:Arial,Helvetica,sans-serif;
@@ -30,7 +27,6 @@ body {
   display:flex;
   flex-direction:column;
 }
-
 a {color:inherit;text-decoration:none;}
 button {font-family:inherit;}
 
@@ -42,7 +38,6 @@ button {font-family:inherit;}
   z-index:10;
   box-shadow:0 3px 15px rgba(30,60,114,.035);
 }
-
 .brand-row {
   max-width:1250px;
   min-height:92px;
@@ -52,33 +47,20 @@ button {font-family:inherit;}
   align-items:center;
   justify-content:center;
 }
-
-.brand {
-  display:flex;
-  align-items:center;
-  gap:15px;
-}
-
-.brand-logo {
-  width:65px;
-  height:65px;
-  object-fit:contain;
-}
-
+.brand {display:flex;align-items:center;gap:15px;}
+.brand-logo {width:65px;height:65px;object-fit:contain;}
 .brand-text h2 {
   color:var(--blue);
   font-size:24px;
   font-weight:900;
   letter-spacing:1.5px;
 }
-
 .brand-text p {
   color:var(--muted);
   font-size:10px;
   letter-spacing:2.2px;
   margin-top:5px;
 }
-
 .nav-menu {
   width:100%;
   display:grid;
@@ -86,7 +68,6 @@ button {font-family:inherit;}
   background:#fff;
   border-top:1px solid #f0f1f6;
 }
-
 .nav-menu a {
   position:relative;
   min-width:0;
@@ -102,17 +83,11 @@ button {font-family:inherit;}
   font-weight:800;
   transition:all .25s ease;
 }
-
-.nav-menu a:hover {
-  color:var(--purple);
-  background:#faf9ff;
-}
-
+.nav-menu a:hover {color:var(--purple);background:#faf9ff;}
 .nav-menu a.active {
   color:var(--blue);
   background:linear-gradient(180deg,#fff,#f6f7ff);
 }
-
 .nav-menu a.active::after {
   content:"";
   position:absolute;
@@ -132,56 +107,39 @@ main {
     radial-gradient(ellipse at 50% 0%,rgba(106,17,203,.045),transparent 48%),
     #f7f8fc;
 }
-
-.stats-container {
-  max-width:1000px;
-  width:100%;
-  margin:0 auto;
-}
-
-.page-heading {
-  text-align:center;
-  margin-bottom:30px;
-}
-
+.stats-container {max-width:1000px;width:100%;margin:0 auto;}
+.page-heading {text-align:center;margin-bottom:30px;}
 .page-heading h1 {
   color:var(--blue);
   font-size:clamp(28px,5vw,40px);
   font-weight:1000;
   letter-spacing:-.7px;
 }
-
 .page-heading h1 span {
   background:linear-gradient(100deg,var(--blue),var(--blue-light),var(--purple));
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
-
 .page-heading p {
   margin-top:9px;
   color:var(--muted);
   font-size:13px;
   line-height:1.7;
 }
-
 .heading-line {
-  width:75px;
-  height:4px;
-  margin:18px auto 0;
+  width:75px;height:4px;margin:18px auto 0;
   border-radius:10px;
   background:linear-gradient(90deg,var(--blue-light),var(--purple));
 }
 
 /* TABS */
-
 .stats-tabs {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:16px;
   margin-bottom:22px;
 }
-
 .stats-tab {
   min-height:125px;
   padding:22px 20px;
@@ -192,40 +150,24 @@ main {
   cursor:pointer;
   transition:transform .2s ease,box-shadow .2s ease;
 }
-
 .stats-tab:hover {transform:translateY(-3px);}
-
 .stats-tab:focus-visible {
   outline:3px solid #8ca8ff;
   outline-offset:3px;
 }
-
-.stats-tab.runs {
-  background:linear-gradient(115deg,#173b75,#2868b5);
-}
-
-.stats-tab.wickets {
-  background:linear-gradient(115deg,#551a8b,#873dd0);
-}
-
+.stats-tab.runs {background:linear-gradient(115deg,#173b75,#2868b5);}
+.stats-tab.wickets {background:linear-gradient(115deg,#551a8b,#873dd0);}
 .stats-tab[aria-selected="true"] {
   box-shadow:0 8px 22px rgba(30,60,114,.20);
   border-color:rgba(255,255,255,.95);
 }
-
-.tab-icon {
-  display:block;
-  font-size:25px;
-  margin-bottom:10px;
-}
-
+.tab-icon {display:block;font-size:25px;margin-bottom:10px;}
 .tab-title {
   display:block;
   font-size:clamp(17px,2.6vw,22px);
   font-weight:900;
   letter-spacing:.5px;
 }
-
 .tab-subtitle {
   display:block;
   margin-top:6px;
@@ -236,7 +178,6 @@ main {
 }
 
 /* PANELS */
-
 .stats-panel {
   background:#fff;
   border:1px solid var(--border);
@@ -244,24 +185,16 @@ main {
   overflow:hidden;
   box-shadow:0 5px 22px rgba(25,43,77,.06);
 }
-
 .stats-panel[hidden] {display:none!important;}
-
 .panel-heading {
   padding:21px 22px;
   color:#fff;
   background:linear-gradient(115deg,#173b75,#2868b5);
 }
-
 .panel-heading.wickets-heading {
   background:linear-gradient(115deg,#551a8b,#873dd0);
 }
-
-.panel-heading h2 {
-  font-size:20px;
-  font-weight:900;
-}
-
+.panel-heading h2 {font-size:20px;font-weight:900;}
 .panel-heading p {
   margin-top:6px;
   font-size:12px;
@@ -269,7 +202,6 @@ main {
 }
 
 /* PLAYER ROWS */
-
 .player-row {
   display:grid;
   grid-template-columns:54px minmax(0,1fr) 42px 75px;
@@ -281,36 +213,25 @@ main {
 }
 
 /* OFFICIAL VCL TEAM COLORS */
-
 .player-row.hrkings {
   background:linear-gradient(100deg,#92400E,#C58A5B);
 }
-
 .player-row.kings {
   background:linear-gradient(100deg,#7C3AED,#DDD6FE);
 }
-
 .player-row.tigers {
   background:linear-gradient(100deg,#F59B38,#FFCA85);
 }
-
 .player-row.stars {
   background:linear-gradient(100deg,#239447,#A8E6B9);
 }
-
 .player-row.fire {
   background:linear-gradient(100deg,#B91C1C,#F5AAAA);
 }
-
 .player-row.strikers {
   background:linear-gradient(100deg,#2474D2,#A9D3FF);
 }
-
-.player-row:hover {
-  filter:brightness(.96);
-  transform:translateY(-1px);
-}
-
+.player-row:hover {filter:brightness(.96);transform:translateY(-1px);}
 .player-row:last-child {border-bottom:none;}
 
 .player-rank {
@@ -325,26 +246,21 @@ main {
   font-size:16px;
   font-weight:900;
 }
-
 .player-row.rank-two .player-rank {
   background:#fff2ce;
   color:#986400;
 }
-
 .player-row.rank-three .player-rank {
   background:#e9edf4;
   color:#536078;
 }
-
 .player-info {min-width:0;}
-
 .player-name {
   font-size:15px;
   font-weight:900;
   color:#18213b;
   overflow-wrap:anywhere;
 }
-
 .player-team {
   display:inline-block;
   margin-top:6px;
@@ -357,18 +273,8 @@ main {
   line-height:1.4;
   max-width:100%;
 }
-
-.player-matches {
-  text-align:center;
-  color:#18213b;
-}
-
-.match-number {
-  display:block;
-  font-size:23px;
-  font-weight:1000;
-}
-
+.player-matches {text-align:center;color:#18213b;}
+.match-number {display:block;font-size:23px;font-weight:1000;}
 .match-label {
   display:block;
   margin-top:3px;
@@ -376,7 +282,6 @@ main {
   font-weight:800;
   letter-spacing:.8px;
 }
-
 .player-stat {
   min-width:75px;
   padding:9px 5px;
@@ -384,14 +289,12 @@ main {
   background:rgba(255,255,255,.88);
   border-radius:4px;
 }
-
 .stat-value {
   display:block;
   color:#4c55d9;
   font-size:23px;
   font-weight:1000;
 }
-
 .stat-label {
   display:block;
   margin-top:4px;
@@ -400,12 +303,7 @@ main {
   font-weight:800;
   letter-spacing:.5px;
 }
-
-.empty-state {
-  padding:35px 20px;
-  text-align:center;
-  color:var(--muted);
-}
+.empty-state {padding:35px 20px;text-align:center;color:var(--muted);}
 
 .footer {
   width:100%;
@@ -414,14 +312,12 @@ main {
   background:#fafbfe;
   border-top:1px solid var(--border);
 }
-
 .footer p {
   color:#8991a5;
   font-size:11px;
   line-height:1.9;
   letter-spacing:.4px;
 }
-
 .footer strong {color:var(--blue);}
 .footer a {color:var(--purple);font-weight:700;}
 
@@ -436,51 +332,39 @@ main {
   .panel-heading {padding:18px;}
   .player-row {padding:15px 16px;gap:10px;}
 }
-
 @media(max-width:400px) {
   .brand-logo {width:48px;height:48px;}
   .brand-text h2 {font-size:18px;}
   .brand-text p {font-size:8px;letter-spacing:1.5px;}
   .brand {gap:10px;}
-
   .nav-menu a {
     min-height:49px;
     padding:12px 1px;
     font-size:11px;
     font-weight:800;
   }
-
   .nav-menu a.active::after {left:12%;right:12%;}
   main {padding:24px 10px 35px;}
   .page-heading {margin-bottom:23px;}
   .page-heading p {font-size:12px;}
   .stats-tabs {gap:10px;}
-
-  .stats-tab {
-    min-height:105px;
-    padding:14px 10px;
-    text-align:center;
-  }
-
+  .stats-tab {min-height:105px;padding:14px 10px;text-align:center;}
   .tab-icon {font-size:22px;margin-bottom:7px;}
   .tab-title {font-size:15px;}
   .tab-subtitle {font-size:9px;letter-spacing:.6px;}
   .panel-heading {padding:16px 14px;}
   .panel-heading h2 {font-size:17px;}
-
   .player-row {
     grid-template-columns:42px minmax(0,1fr) 27px 62px;
     padding:14px 9px;
     gap:7px;
   }
-
   .player-rank {
     width:36px;
     height:36px;
     border-radius:10px;
     font-size:13px;
   }
-
   .player-name {font-size:13px;}
   .player-team {font-size:9px;padding:3px 7px;}
   .match-number {font-size:19px;}
@@ -489,7 +373,6 @@ main {
   .stat-value {font-size:19px;}
   .stat-label {font-size:8px;}
 }
-
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after {
     animation-duration:.01ms!important;
@@ -604,83 +487,83 @@ const wicketsPanel = document.getElementById("wicketsPanel");
 const runsList = document.getElementById("runsList");
 const wicketsList = document.getElementById("wicketsList");
 
-/* TOP 5 BATTERS */
+/* UPDATED TOP 5 BATTERS */
 
 const batters = [
   {
-    name:"Siam (jr)",
+    name:"SIAM (JR)",
     team:"HR KINGS VATKURA",
-    matches:2,
-    value:118,
+    matches:3,
+    value:129,
     teamClass:"hrkings"
   },
   {
-    name:"Sohan",
+    name:"SOHAN (KHALATO)",
     team:"VATKURA KINGS",
-    matches:2,
-    value:59,
+    matches:4,
+    value:116,
     teamClass:"kings"
   },
   {
-    name:"Shuvo (jr)",
-    team:"VATKURA TIGERS",
-    matches:3,
-    value:53,
-    teamClass:"tigers"
-  },
-  {
-    name:"Hridoy",
+    name:"HRIDOY",
     team:"HR KINGS VATKURA",
-    matches:2,
-    value:49,
+    matches:3,
+    value:69,
     teamClass:"hrkings"
   },
   {
-    name:"Yousuf -c",
+    name:"SHUVO (SR)",
     team:"VATKURA FIRE EIGHT",
-    matches:2,
-    value:42,
+    matches:4,
+    value:64,
     teamClass:"fire"
+  },
+  {
+    name:"SHUVO (JR)",
+    team:"VATKURA TIGERS",
+    matches:4,
+    value:62,
+    teamClass:"tigers"
   }
 ];
 
-/* TOP 5 BOWLERS */
+/* UPDATED TOP 5 BOWLERS */
 
 const bowlers = [
   {
-    name:"Johirul",
+    name:"JOHIRUL",
     team:"VATKURA KINGS",
-    matches:2,
-    value:10,
+    matches:4,
+    value:12,
     teamClass:"kings"
   },
   {
-    name:"Rahad",
+    name:"RAHAD",
     team:"VATKURA STARS",
-    matches:2,
-    value:7,
+    matches:3,
+    value:11,
     teamClass:"stars"
   },
   {
-    name:"Shuvo",
+    name:"SHUVO (SR)",
     team:"VATKURA FIRE EIGHT",
-    matches:3,
+    matches:4,
+    value:6,
+    teamClass:"fire"
+  },
+  {
+    name:"HARUN",
+    team:"VATKURA TIGERS",
+    matches:4,
+    value:5,
+    teamClass:"tigers"
+  },
+  {
+    name:"ANIK",
+    team:"VATKURA FIRE EIGHT",
+    matches:4,
     value:5,
     teamClass:"fire"
-  },
-  {
-    name:"Anik",
-    team:"VATKURA FIRE EIGHT",
-    matches:3,
-    value:4,
-    teamClass:"fire"
-  },
-  {
-    name:"Shuvo (jr)",
-    team:"VATKURA TIGERS",
-    matches:3,
-    value:4,
-    teamClass:"tigers"
   }
 ];
 
@@ -699,7 +582,6 @@ function escapeHTML(value) {
 /* RENDER PLAYER CARDS */
 
 function renderPlayers(players,type) {
-
   return players.map((player,index) => {
 
     const rankClass =
@@ -708,10 +590,16 @@ function renderPlayers(players,type) {
 
     const label = type === "runs" ? "RUNS" : "WICKETS";
 
+    // Equal wicket totals share the same rank.
+    const rank = type === "wickets" &&
+                 index > 0 &&
+                 player.value === players[index-1].value
+                   ? index
+                   : index+1;
+
     return `
       <div class="player-row ${escapeHTML(player.teamClass)} ${rankClass}">
-
-        <div class="player-rank">${index+1}</div>
+        <div class="player-rank">${rank}</div>
 
         <div class="player-info">
           <div class="player-name">${escapeHTML(player.name)}</div>
@@ -727,10 +615,8 @@ function renderPlayers(players,type) {
           <span class="stat-value">${escapeHTML(player.value)}</span>
           <span class="stat-label">${label}</span>
         </div>
-
       </div>
     `;
-
   }).join("");
 }
 
@@ -742,7 +628,6 @@ wicketsList.innerHTML = renderPlayers(bowlers,"wickets");
 /* TAB SWITCHING */
 
 function showStats(type) {
-
   const showRuns = type === "runs";
 
   runsPanel.hidden = !showRuns;
