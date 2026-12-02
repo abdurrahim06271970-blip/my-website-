@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -245,6 +244,25 @@ tbody tr td:last-child {
   border-radius: 5px;
   background: #FFD700;
   color: #513800;
+  font-size: 10px;
+  font-weight: 900;
+  vertical-align: middle;
+  letter-spacing: 0.3px;
+}
+
+/* ELIMINATED BADGE */
+
+.eliminated-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+  margin-left: 4px;
+  border-radius: 5px;
+  background: #EF4444;
+  color: #ffffff;
   font-size: 10px;
   font-weight: 900;
   vertical-align: middle;
@@ -528,7 +546,8 @@ tbody tr.strikers td {
     border-radius: 6px;
   }
 
-  .qualified-badge {
+  .qualified-badge,
+  .eliminated-badge {
     min-width: 18px;
     height: 18px;
     font-size: 9px;
@@ -888,17 +907,19 @@ function renderPointsTable(matchData) {
       ? "—"
       : (team.nrr > 0 ? "+" : "") + team.nrr.toFixed(3);
 
-    /* Automatically show Q for the top 2 teams. */
+    /* Q for 1st and 2nd place; E for 6th place. */
 
-    const qualifiedBadge = index < 2
+    const badge = index < 2
       ? '<span class="qualified-badge">Q</span>'
-      : '';
+      : index === 5
+        ? '<span class="eliminated-badge">E</span>'
+        : '';
 
     return `
       <tr class="${team.className}">
         <td>
           <span class="rank">${index + 1}</span>
-          ${qualifiedBadge}
+          ${badge}
         </td>
         <td class="team-cell">
           <span class="team-name">${team.name}</span>
