@@ -98,7 +98,6 @@ button {font-family:inherit;}
   border-radius:5px 5px 0 0;
   background:linear-gradient(90deg,var(--blue-light),var(--purple));
 }
-
 main {
   flex:1;
   width:100%;
@@ -151,10 +150,7 @@ main {
   transition:transform .2s ease,box-shadow .2s ease;
 }
 .stats-tab:hover {transform:translateY(-3px);}
-.stats-tab:focus-visible {
-  outline:3px solid #8ca8ff;
-  outline-offset:3px;
-}
+.stats-tab:focus-visible {outline:3px solid #8ca8ff;outline-offset:3px;}
 .stats-tab.runs {background:linear-gradient(115deg,#173b75,#2868b5);}
 .stats-tab.wickets {background:linear-gradient(115deg,#551a8b,#873dd0);}
 .stats-tab[aria-selected="true"] {
@@ -246,14 +242,8 @@ main {
   font-size:16px;
   font-weight:900;
 }
-.player-row.rank-two .player-rank {
-  background:#fff2ce;
-  color:#986400;
-}
-.player-row.rank-three .player-rank {
-  background:#e9edf4;
-  color:#536078;
-}
+.player-row.rank-two .player-rank {background:#fff2ce;color:#986400;}
+.player-row.rank-three .player-rank {background:#e9edf4;color:#536078;}
 .player-info {min-width:0;}
 .player-name {
   font-size:15px;
@@ -289,12 +279,7 @@ main {
   background:rgba(255,255,255,.88);
   border-radius:4px;
 }
-.stat-value {
-  display:block;
-  color:#4c55d9;
-  font-size:23px;
-  font-weight:1000;
-}
+.stat-value {display:block;color:#4c55d9;font-size:23px;font-weight:1000;}
 .stat-label {
   display:block;
   margin-top:4px;
@@ -312,12 +297,7 @@ main {
   background:#fafbfe;
   border-top:1px solid var(--border);
 }
-.footer p {
-  color:#8991a5;
-  font-size:11px;
-  line-height:1.9;
-  letter-spacing:.4px;
-}
+.footer p {color:#8991a5;font-size:11px;line-height:1.9;letter-spacing:.4px;}
 .footer strong {color:var(--blue);}
 .footer a {color:var(--purple);font-weight:700;}
 
@@ -337,12 +317,7 @@ main {
   .brand-text h2 {font-size:18px;}
   .brand-text p {font-size:8px;letter-spacing:1.5px;}
   .brand {gap:10px;}
-  .nav-menu a {
-    min-height:49px;
-    padding:12px 1px;
-    font-size:11px;
-    font-weight:800;
-  }
+  .nav-menu a {min-height:49px;padding:12px 1px;font-size:11px;font-weight:800;}
   .nav-menu a.active::after {left:12%;right:12%;}
   main {padding:24px 10px 35px;}
   .page-heading {margin-bottom:23px;}
@@ -359,12 +334,7 @@ main {
     padding:14px 9px;
     gap:7px;
   }
-  .player-rank {
-    width:36px;
-    height:36px;
-    border-radius:10px;
-    font-size:13px;
-  }
+  .player-rank {width:36px;height:36px;border-radius:10px;font-size:13px;}
   .player-name {font-size:13px;}
   .player-team {font-size:9px;padding:3px 7px;}
   .match-number {font-size:19px;}
@@ -418,33 +388,19 @@ main {
   </section>
 
   <section class="stats-tabs" role="tablist" aria-label="Player statistics">
-
-    <button
-      class="stats-tab runs"
-      id="runsTab"
-      type="button"
-      role="tab"
-      aria-selected="true"
-      aria-controls="runsPanel"
-    >
+    <button class="stats-tab runs" id="runsTab" type="button"
+      role="tab" aria-selected="true" aria-controls="runsPanel">
       <span class="tab-icon">🏏</span>
       <span class="tab-title">MOST RUNS</span>
       <span class="tab-subtitle">TOP 5 BATTERS</span>
     </button>
 
-    <button
-      class="stats-tab wickets"
-      id="wicketsTab"
-      type="button"
-      role="tab"
-      aria-selected="false"
-      aria-controls="wicketsPanel"
-    >
+    <button class="stats-tab wickets" id="wicketsTab" type="button"
+      role="tab" aria-selected="false" aria-controls="wicketsPanel">
       <span class="tab-icon">🎯</span>
       <span class="tab-title">MOST WICKETS</span>
       <span class="tab-subtitle">TOP 5 BOWLERS</span>
     </button>
-
   </section>
 
   <section class="stats-panel" id="runsPanel" role="tabpanel" aria-labelledby="runsTab">
@@ -455,7 +411,8 @@ main {
     <div id="runsList"></div>
   </section>
 
-  <section class="stats-panel" id="wicketsPanel" role="tabpanel" aria-labelledby="wicketsTab" hidden>
+  <section class="stats-panel" id="wicketsPanel" role="tabpanel"
+    aria-labelledby="wicketsTab" hidden>
     <div class="panel-heading wickets-heading">
       <h2>🎯 TOP 5 WICKET TAKERS</h2>
       <p>Leading bowlers of the tournament</p>
@@ -493,36 +450,36 @@ const batters = [
   {
     name:"SIAM (JR)",
     team:"HR KINGS VATKURA",
-    matches:3,
-    value:129,
+    matches:5,
+    value:162,
     teamClass:"hrkings"
   },
   {
     name:"SOHAN (KHALATO)",
     team:"VATKURA KINGS",
-    matches:4,
-    value:116,
+    matches:5,
+    value:136,
     teamClass:"kings"
   },
   {
-    name:"HRIDOY",
-    team:"HR KINGS VATKURA",
-    matches:3,
-    value:69,
-    teamClass:"hrkings"
+    name:"MUNNA",
+    team:"VATKURA STARS",
+    matches:5,
+    value:96,
+    teamClass:"stars"
   },
   {
-    name:"SHUVO (SR)",
-    team:"VATKURA FIRE EIGHT",
-    matches:4,
-    value:64,
-    teamClass:"fire"
+    name:"RAHAT",
+    team:"VATKURA KINGS",
+    matches:5,
+    value:94,
+    teamClass:"kings"
   },
   {
-    name:"SHUVO (JR)",
+    name:"HARUN-C",
     team:"VATKURA TIGERS",
-    matches:4,
-    value:62,
+    matches:5,
+    value:79,
     teamClass:"tigers"
   }
 ];
@@ -533,16 +490,23 @@ const bowlers = [
   {
     name:"JOHIRUL",
     team:"VATKURA KINGS",
-    matches:4,
-    value:12,
+    matches:5,
+    value:13,
     teamClass:"kings"
   },
   {
     name:"RAHAD",
     team:"VATKURA STARS",
-    matches:3,
-    value:11,
+    matches:4,
+    value:12,
     teamClass:"stars"
+  },
+  {
+    name:"SIAM (JR)",
+    team:"HR KINGS VATKURA",
+    matches:5,
+    value:11,
+    teamClass:"hrkings"
   },
   {
     name:"SHUVO (SR)",
@@ -552,18 +516,11 @@ const bowlers = [
     teamClass:"fire"
   },
   {
-    name:"HARUN",
-    team:"VATKURA TIGERS",
+    name:"TASBIH",
+    team:"VATKURA STRIKERS",
     matches:4,
-    value:5,
-    teamClass:"tigers"
-  },
-  {
-    name:"ANIK",
-    team:"VATKURA FIRE EIGHT",
-    matches:4,
-    value:5,
-    teamClass:"fire"
+    value:6,
+    teamClass:"strikers"
   }
 ];
 
