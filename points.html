@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -907,13 +908,11 @@ function renderPointsTable(matchData) {
       ? "—"
       : (team.nrr > 0 ? "+" : "") + team.nrr.toFixed(3);
 
-    /* Q for 1st and 2nd place; E for 6th place. */
+    /* Q for top 4 teams; E for last 2 teams. */
 
-    const badge = index < 2
+    const badge = index < 4
       ? '<span class="qualified-badge">Q</span>'
-      : index === 5
-        ? '<span class="eliminated-badge">E</span>'
-        : '';
+      : '<span class="eliminated-badge">E</span>';
 
     return `
       <tr class="${team.className}">
